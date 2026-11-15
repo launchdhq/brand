@@ -1,0 +1,23 @@
+# frozen_string_literal: true
+
+require "test_helper"
+
+class EngineCssTest < Minitest::Test
+  ROLES = %w[canvas surface subtle fg muted border accent on-accent accent-soft accent-text].map { "--whose-#{it}" } +
+          %w[--launchd-highlight --launchd-on-highlight --launchd-lavender]
+  CSS = File.read(File.expand_path("../app/assets/tailwind/launchd_brand/engine.css", __dir__))
+
+  def test_light_mode_sets_every_brand_role
+    light = CSS[/:root\s*\{[^}]*\}/]
+    ROLES.each { assert_includes light, "#{it}:" }
+  end
+
+  def test_dark_mode_sets_every_brand_role
+    dark = CSS[/prefers-color-scheme:\s*dark\)\s*\{\s*:root\s*\{[^}]*\}/]
+    ROLES.each { assert_includes dark, "#{it}:" }
+  end
+
+  def test_the_gem_leaves_the_status_colors_to_whose_components
+    %w[positive negative warning backdrop radius].each { refute_match(/--whose-#{it}/, CSS) }
+  end
+end
