@@ -5,6 +5,7 @@
   --whose-fg: #1a1051;
   --whose-muted: #5b5680;
   --whose-border: #7e8983;
+  --whose-skeleton: #c8d0cc;
   --whose-accent: #1a1051;
   --whose-on-accent: #ffffff;
   --whose-accent-soft: #e0dffd;
@@ -24,6 +25,7 @@
     --whose-fg: #e8edea;
     --whose-muted: #a9a7d6;
     --whose-border: #665fbb;
+    --whose-skeleton: #332a7c;
     --whose-accent: #9290f4;
     --whose-on-accent: #1a1051;
     --whose-accent-soft: #2b2370;
