@@ -3,8 +3,8 @@
 require "test_helper"
 
 class EngineCssTest < Minitest::Test
-  ROLES = %w[canvas surface subtle fg muted border accent on-accent accent-soft accent-text].map { "--whose-#{it}" } +
-          %w[--launchd-highlight --launchd-on-highlight --launchd-lavender]
+  ROLES = %w[canvas surface subtle fg muted border skeleton accent on-accent accent-soft accent-text]
+          .map { "--whose-#{it}" } + %w[--launchd-highlight --launchd-on-highlight --launchd-lavender]
   CSS = File.read(File.expand_path("../app/assets/tailwind/launchd_brand/engine.css", __dir__))
 
   def test_light_mode_sets_every_brand_role
