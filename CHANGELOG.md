@@ -6,6 +6,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Added
+- `.github/workflows/pr-to-release.yml` runs `waywho/pr-to-release`, the same action as whose-components. A `major`, `minor` or `patch` label on a merged pull request bumps the version, updates `CHANGELOG.md`, tags the release and makes a GitHub Release.
+- `bin/bump` writes the next version into `lib/launchd_brand/version.rb`, the README install line and `Gemfile.lock`. The workflow runs it as `version-command`.
+- `CHANGELOG.md`, with the releases 0.1.0 to 0.1.3.
+- `.github/pull_request_template.md` with the changelog headings.
+- A "Release" section in the README.
+### Fixed
+- The README now counts 11 brand colour roles. Version 0.1.3 added `skeleton`.
+- `main` has no ruleset, so the built-in `GITHUB_TOKEN` can push the release commit and the tag. No deploy key is needed.
+- The labels `major`, `minor` and `patch` do not exist in this repo yet. A separate `launchdhq/infra` PR adds them through `provision`.
+- Tests: 2 new tests for `bin/bump`. All 7 tests pass, and Rubocop finds no problems.
 
 ## [0.1.3] - 2026-12-04
 ### Added
