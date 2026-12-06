@@ -1,10 +1,10 @@
 # frozen_string_literal: true
 
-require_relative "lib/launchd_brand/version"
+require_relative "lib/launchd/brand/version"
 
 Gem::Specification.new do |spec|
   spec.name = "launchd-brand"
-  spec.version = LaunchdBrand::VERSION
+  spec.version = Launchd::Brand::VERSION
   spec.authors = ["WeiHsi Hu"]
   spec.email = ["walzerfan@yahoo.com"]
   spec.homepage = "https://github.com/launchdhq/brand"

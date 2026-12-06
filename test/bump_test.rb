@@ -7,7 +7,7 @@ require "tmpdir"
 
 class BumpTest < Minitest::Test
   ROOT = File.expand_path("..", __dir__)
-  FILES = %w[lib/launchd_brand/version.rb README.md Gemfile.lock].freeze
+  FILES = %w[lib/launchd/brand/version.rb README.md Gemfile.lock].freeze
 
   def test_bump_writes_the_next_version_into_the_version_readme_and_lockfile
     Dir.mktmpdir do |dir|
@@ -16,7 +16,7 @@ class BumpTest < Minitest::Test
       _output, status = Open3.capture2e({ "NEXT_VERSION" => "0.2.0" }, "ruby", File.join(ROOT, "bin/bump"), dir)
 
       assert_predicate status, :success?
-      assert_includes File.read(File.join(dir, "lib/launchd_brand/version.rb")), 'VERSION = "0.2.0"'
+      assert_includes File.read(File.join(dir, "lib/launchd/brand/version.rb")), 'VERSION = "0.2.0"'
       assert_includes File.read(File.join(dir, "README.md")), 'tag: "v0.2.0"'
       assert_equal 2, File.read(File.join(dir, "Gemfile.lock")).scan("launchd-brand (0.2.0)").size
     end
