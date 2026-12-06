@@ -5,9 +5,11 @@
 ## What the gem holds
 
 - `app/assets/tailwind/launchd_brand/engine.css`: the 11 brand color roles, the 2 font roles, and the 3 Launchd colors, in light and dark mode. It also sets `h1` to the display font.
-- 4 SVG logos: `launchd_brand/logo-black.svg`, `launchd_brand/logo-white.svg`, `launchd_brand/icon-black.svg` and `launchd_brand/icon-white.svg`.
-- The partial `launchd_brand/fonts`: 2 preconnect links and the Google Fonts link for Kanit and Source Sans 3.
+- 4 SVG logos: `launchd/brand/logo-black.svg`, `launchd/brand/logo-white.svg`, `launchd/brand/icon-black.svg` and `launchd/brand/icon-white.svg`.
+- The partial `launchd/brand/fonts`: 2 preconnect links and the Google Fonts link for Kanit and Source Sans 3.
 - The Tailwind colors `highlight`, `on-highlight` and `lavender`.
+
+The Ruby module is `Launchd::Brand`. The engine name is `launchd_brand`, so the Tailwind source and the built CSS file keep that name.
 
 The gem holds no component and no other Ruby logic. The success, error and warning colors, the backdrop and the radius keep the `whose-components` defaults.
 
@@ -33,7 +35,7 @@ Import the built CSS in `app/assets/tailwind/application.css`, after `whose_comp
 Render the fonts partial in your layout head:
 
 ```erb
-<%= render "launchd_brand/fonts" %>
+<%= render "launchd/brand/fonts" %>
 ```
 
 Run `bin/rails tailwindcss:build` to build the CSS files.

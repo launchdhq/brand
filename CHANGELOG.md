@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 ### Added
 - `.github/workflows/pr-to-release.yml` runs `waywho/pr-to-release`, the same action as whose-components. A `major`, `minor` or `patch` label on a merged pull request bumps the version, updates `CHANGELOG.md`, tags the release and makes a GitHub Release.
-- `bin/bump` writes the next version into `lib/launchd_brand/version.rb`, the README install line and `Gemfile.lock`. The workflow runs it as `version-command`.
+- `bin/bump` writes the next version into `lib/launchd/brand/version.rb`, the README install line and `Gemfile.lock`. The workflow runs it as `version-command`.
 - `CHANGELOG.md`, with the releases 0.1.0 to 0.1.3.
 - `.github/pull_request_template.md` with the changelog headings.
 - A "Release" section in the README.

@@ -9,7 +9,7 @@ abort "Set NEXT_VERSION, for example NEXT_VERSION=0.2.0." unless version.match?(
 root = ARGV.first || File.expand_path("..", __dir__)
 
 {
-  "lib/launchd_brand/version.rb" => [/VERSION = "[^"]+"/, %(VERSION = "#{version}")],
+  "lib/launchd/brand/version.rb" => [/VERSION = "[^"]+"/, %(VERSION = "#{version}")],
   "README.md" => [/tag: "v[^"]+"/, %(tag: "v#{version}")],
   "Gemfile.lock" => [/launchd-brand \([^)]+\)/, "launchd-brand (#{version})"]
 }.each do |file, (pattern, replacement)|
