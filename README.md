@@ -18,7 +18,7 @@ The gem holds no component and no other Ruby logic. The success, error and warni
 Add the gem to your app's `Gemfile`:
 
 ```ruby
-gem "launchd-brand", github: "launchdhq/brand", tag: "v0.2.0"
+gem "launchd-brand", github: "launchdhq/brand", tag: "v0.3.0"
 ```
 
 Run `bundle install`.

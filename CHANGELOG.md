@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-07
+### Changed
+- Give boxes a shadow in place of a border, and form fields a dark edge
+
 ## [0.2.0] - 2026-12-06
 ### Added
 - `.github/workflows/pr-to-release.yml` runs `waywho/pr-to-release`, the same action as whose-components. A `major`, `minor` or `patch` label on a merged pull request bumps the version, updates `CHANGELOG.md`, tags the release and makes a GitHub Release.
@@ -43,7 +47,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - The Launchd brand engine: the colour tokens for whose-components, the fonts and the logo.
 
-[Unreleased]: https://github.com/launchdhq/brand/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/launchdhq/brand/compare/v0.3.0...HEAD
+[0.3.0]: https://github.com/launchdhq/brand/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/launchdhq/brand/compare/v0.1.3...v0.2.0
 [0.1.3]: https://github.com/launchdhq/brand/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/launchdhq/brand/compare/v0.1.1...v0.1.2
