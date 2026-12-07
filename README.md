@@ -4,7 +4,7 @@
 
 ## What the gem holds
 
-- `app/assets/tailwind/launchd_brand/engine.css`: the 12 brand color roles, the 2 font roles, and the 3 Launchd colors, in light and dark mode. It also sets `h1` to the display font.
+- `app/assets/tailwind/launchd_brand/engine.css`: the 13 brand color roles, the box shadow, the 2 font roles, and the 3 Launchd colors, in light and dark mode. It also sets `h1` to the display font.
 - 4 SVG logos: `launchd/brand/logo-black.svg`, `launchd/brand/logo-white.svg`, `launchd/brand/icon-black.svg` and `launchd/brand/icon-white.svg`.
 - The partial `launchd/brand/fonts`: 2 preconnect links and the Google Fonts link for Kanit and Source Sans 3.
 - The Tailwind colors `highlight`, `on-highlight` and `lavender`.
