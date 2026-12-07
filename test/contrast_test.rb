@@ -7,13 +7,13 @@ class ContrastTest < Minitest::Test
   LIGHT = CSS[/:root\s*\{[^}]*\}/]
   DARK = CSS[/prefers-color-scheme:\s*dark\)\s*\{\s*:root\s*\{[^}]*\}/]
 
-  # whose-components draws form fields with border-border on bg-surface, and WCAG 1.4.11 asks 3:1 for that edge.
+  # whose-components draws form fields with border-field-border on bg-surface, and WCAG 1.4.11 asks 3:1 for that edge.
   def test_the_field_edge_reaches_3_to_1_in_light_and_dark_mode
     { light: LIGHT, dark: DARK }.each do |mode, block|
       %w[surface canvas].each do |background|
-        ratio = contrast(color(block, "border"), color(block, background))
+        ratio = contrast(color(block, "field-border"), color(block, background))
 
-        assert_operator ratio, :>=, 3.0, "#{mode}: border on #{background} is #{ratio.round(2)}:1"
+        assert_operator ratio, :>=, 3.0, "#{mode}: field-border on #{background} is #{ratio.round(2)}:1"
       end
     end
   end
