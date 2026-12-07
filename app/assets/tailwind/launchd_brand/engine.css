@@ -4,7 +4,8 @@
   --whose-subtle: #dbe2de;
   --whose-fg: #1a1051;
   --whose-muted: #5b5680;
-  --whose-border: #7e8983;
+  --whose-border: #cfd6d2;
+  --whose-field-border: #7e8983;
   --whose-skeleton: #c8d0cc;
   --whose-accent: #1a1051;
   --whose-on-accent: #ffffff;
@@ -24,7 +25,8 @@
     --whose-subtle: #251a6b;
     --whose-fg: #e8edea;
     --whose-muted: #a9a7d6;
-    --whose-border: #665fbb;
+    --whose-border: #332a7c;
+    --whose-field-border: #665fbb;
     --whose-skeleton: #332a7c;
     --whose-accent: #9290f4;
     --whose-on-accent: #1a1051;
