@@ -14,7 +14,7 @@ For Kanit, `font-medium` (500) is semibold and `font-semibold` (600) is bold.
 
 ## What the gem holds
 
-- `app/assets/tailwind/launchd_brand/engine.css`: the 13 brand color roles, the box shadow, the body font, and the 3 Launchd colors, in light and dark mode. It also adds the Tailwind font `headline`.
+- `app/assets/tailwind/launchd_brand/engine.css`: the 15 brand color roles, the box shadow, the body font, and the 3 Launchd colors, in light and dark mode. It also adds the Tailwind font `headline`.
 - 4 SVG logos: `launchd/brand/logo-black.svg`, `launchd/brand/logo-white.svg`, `launchd/brand/icon-black.svg` and `launchd/brand/icon-white.svg`.
 - The partial `launchd/brand/fonts`: 2 preconnect links and the Google Fonts link for Kanit, League Spartan and Open Sans.
 - The Tailwind colors `highlight`, `on-highlight` and `lavender`, and the Tailwind font `headline`.
