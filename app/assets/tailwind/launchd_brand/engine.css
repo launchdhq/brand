@@ -9,6 +9,8 @@
   --whose-box-border: transparent;
   --whose-box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
   --whose-skeleton: #c8d0cc;
+  --whose-secondary: var(--whose-skeleton);
+  --whose-secondary-border: transparent;
   --whose-accent: #1a1051;
   --whose-on-accent: #ffffff;
   --whose-accent-soft: #e0dffd;
@@ -31,6 +33,8 @@
     --whose-box-border: #332a7c;
     --whose-box-shadow: none;
     --whose-skeleton: #332a7c;
+    --whose-secondary: var(--whose-skeleton);
+    --whose-secondary-border: transparent;
     --whose-accent: #9290f4;
     --whose-on-accent: #1a1051;
     --whose-accent-soft: #2b2370;
