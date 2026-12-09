@@ -6,6 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Added
+- The Tailwind font `font-headline` (Kanit), for the marketing hero headline, the `hub` sign-in panel and secondary headlines.
+- A "Fonts" table in `README.md` and a "Fonts" section in `USAGE.md`, with the rule: a block has a secondary headline or a lead, never both.
+### Changed
+- The body font `--whose-font-sans` is Open Sans in place of Myriad Pro and Source Sans 3.
+- Headings use League Spartan from `whose-components`.
+- The font link loads Kanit 300, 500 and 600, League Spartan 600, and Open Sans 400 and 600.
+- The fonts partial has a strict locals comment.
+### Removed
+- The Kanit override of `--whose-font-display`.
+- The brand `h1` rule, because `whose-components` already sets the display font on `h1` to `h6`.
+### Fixed
+- Headings no longer get a fake bold Kanit 600. Labels and buttons no longer get 400 when they ask for 500.
 
 ## [0.3.0] - 2026-12-07
 ### Changed
