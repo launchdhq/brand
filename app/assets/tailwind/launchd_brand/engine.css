@@ -13,8 +13,7 @@
   --whose-on-accent: #ffffff;
   --whose-accent-soft: #e0dffd;
   --whose-accent-text: #3d38a6;
-  --whose-font-sans: "Myriad Pro", "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
-  --whose-font-display: "Kanit", ui-sans-serif, system-ui, sans-serif;
+  --whose-font-sans: "Open Sans", ui-sans-serif, system-ui, sans-serif;
   --launchd-highlight: #fff35a;
   --launchd-on-highlight: #1a1051;
   --launchd-lavender: #9290f4;
@@ -48,4 +47,6 @@
   --color-lavender: var(--launchd-lavender);
 }
 
-@layer base { h1 { font-family: var(--whose-font-display); } }
+@theme {
+  --font-headline: "Kanit", ui-sans-serif, system-ui, sans-serif;
+}
