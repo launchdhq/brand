@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.1] - 2026-12-09
+### Added
+- `--whose-secondary: var(--whose-skeleton)`: `#c8d0cc` in light mode and `#332a7c` in dark mode. The palette gets no new shade.
+- `--whose-secondary-border: transparent`.
+### Changed
+- `README.md` names 15 brand color roles.
+
 ## [0.4.0] - 2026-12-09
 ### Added
 - The Tailwind font `font-headline` (Kanit), for the marketing hero headline, the `hub` sign-in panel and secondary headlines.
@@ -62,7 +69,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - The Launchd brand engine: the colour tokens for whose-components, the fonts and the logo.
 
-[Unreleased]: https://github.com/launchdhq/brand/compare/v0.4.0...HEAD
+[Unreleased]: https://github.com/launchdhq/brand/compare/v0.4.1...HEAD
+[0.4.1]: https://github.com/launchdhq/brand/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/launchdhq/brand/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/launchdhq/brand/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/launchdhq/brand/compare/v0.1.3...v0.2.0
