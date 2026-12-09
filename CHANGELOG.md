@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [0.4.0] - 2026-12-09
 ### Added
 - The Tailwind font `font-headline` (Kanit), for the marketing hero headline, the `hub` sign-in panel and secondary headlines.
 - A "Fonts" table in `README.md` and a "Fonts" section in `USAGE.md`, with the rule: a block has a secondary headline or a lead, never both.
@@ -60,7 +62,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - The Launchd brand engine: the colour tokens for whose-components, the fonts and the logo.
 
-[Unreleased]: https://github.com/launchdhq/brand/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/launchdhq/brand/compare/v0.4.0...HEAD
+[0.4.0]: https://github.com/launchdhq/brand/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/launchdhq/brand/compare/v0.2.0...v0.3.0
 [0.2.0]: https://github.com/launchdhq/brand/compare/v0.1.3...v0.2.0
 [0.1.3]: https://github.com/launchdhq/brand/compare/v0.1.2...v0.1.3
