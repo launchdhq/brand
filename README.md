@@ -1,13 +1,23 @@
 # Launchd brand
 
-`launchd-brand` is a Rails engine. It gives a Rails app the Launchd brand: the brand colors in light and dark mode, the Kanit and Source Sans 3 fonts, and the SVG logos.
+`launchd-brand` is a Rails engine. It gives a Rails app the Launchd brand: the brand colors in light and dark mode, the fonts, and the SVG logos.
+
+## Fonts
+
+| Tailwind font | Font | Weights | Use |
+|---|---|---|---|
+| `font-sans` | Open Sans | 400, 600 | Body text, buttons, labels, navigation, tables and badges |
+| `font-display` | League Spartan | 600 | `h1` to `h3` in the apps. `whose-components` sets it on `h1` to `h6`. |
+| `font-headline` | Kanit | 300, 500, 600 | The marketing hero headline (500), the `hub` sign-in panel and secondary headlines (300) |
+
+For Kanit, `font-medium` (500) is semibold and `font-semibold` (600) is bold.
 
 ## What the gem holds
 
-- `app/assets/tailwind/launchd_brand/engine.css`: the 13 brand color roles, the box shadow, the 2 font roles, and the 3 Launchd colors, in light and dark mode. It also sets `h1` to the display font.
+- `app/assets/tailwind/launchd_brand/engine.css`: the 13 brand color roles, the box shadow, the body font, and the 3 Launchd colors, in light and dark mode. It also adds the Tailwind font `headline`.
 - 4 SVG logos: `launchd/brand/logo-black.svg`, `launchd/brand/logo-white.svg`, `launchd/brand/icon-black.svg` and `launchd/brand/icon-white.svg`.
-- The partial `launchd/brand/fonts`: 2 preconnect links and the Google Fonts link for Kanit and Source Sans 3.
-- The Tailwind colors `highlight`, `on-highlight` and `lavender`.
+- The partial `launchd/brand/fonts`: 2 preconnect links and the Google Fonts link for Kanit, League Spartan and Open Sans.
+- The Tailwind colors `highlight`, `on-highlight` and `lavender`, and the Tailwind font `headline`.
 
 The Ruby module is `Launchd::Brand`. The engine name is `launchd_brand`, so the Tailwind source and the built CSS file keep that name.
 
