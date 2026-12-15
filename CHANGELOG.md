@@ -8,6 +8,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 ### Added
 - Add Dependabot config with grouped Bundler updates
+### Security
+- `websocket-driver` goes from 0.8.2 to 0.9.2, and `websocket-extensions` from 0.1.5 to 0.3.0.
+- `rack` goes from 3.2.8 to 3.2.9.
 
 ## [0.4.1] - 2026-12-09
 ### Added
