@@ -6,8 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [0.4.2] - 2026-12-22
 ### Added
 - Add Dependabot config with grouped Bundler updates
+- The gem sets `--whose-font-display`, so `h1` to `h6` use Schibsted Grotesk.
+### Changed
+- The brand font is Schibsted Grotesk, in the weights 400 to 800. It replaces Kanit, League Spartan and Open Sans.
+- The classes `font-sans`, `font-display` and `font-headline` keep their names. All three now use Schibsted Grotesk.
+- The fonts partial loads one family from Google Fonts.
+- The fonts partial no longer loads weight 300. A headline with `font-light` must change to `font-normal` in the app that uses it.
+- `README.md` and `USAGE.md` give the new font rules.
+- This PR needs the label `minor`. The release workflow then bumps the version.
+- `hub` and `site` show the new font only after each app takes the new gem version. Those are separate PRs.
 ### Security
 - `websocket-driver` goes from 0.8.2 to 0.9.2, and `websocket-extensions` from 0.1.5 to 0.3.0.
 - `rack` goes from 3.2.8 to 3.2.9.
@@ -74,7 +85,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - The Launchd brand engine: the colour tokens for whose-components, the fonts and the logo.
 
-[Unreleased]: https://github.com/launchdhq/brand/compare/v0.4.1...HEAD
+[Unreleased]: https://github.com/launchdhq/brand/compare/v0.4.2...HEAD
+[0.4.2]: https://github.com/launchdhq/brand/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/launchdhq/brand/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/launchdhq/brand/compare/v0.3.0...v0.4.0
 [0.3.0]: https://github.com/launchdhq/brand/compare/v0.2.0...v0.3.0
