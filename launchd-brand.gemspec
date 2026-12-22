@@ -9,7 +9,7 @@ Gem::Specification.new do |spec|
   spec.email = ["walzerfan@yahoo.com"]
   spec.homepage = "https://github.com/launchdhq/brand"
   spec.summary = "The Launchd brand for Rails: brand colors in light and dark mode, fonts and logos in one engine."
-  spec.description = "A Rails engine with the Launchd colors, the Open Sans, League Spartan and Kanit fonts, " \
+  spec.description = "A Rails engine with the Launchd colors, the Schibsted Grotesk font, " \
                      "and the SVG logos."
   spec.license = "MIT"
 

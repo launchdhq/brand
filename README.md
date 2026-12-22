@@ -6,17 +6,17 @@
 
 | Tailwind font | Font | Weights | Use |
 |---|---|---|---|
-| `font-sans` | Open Sans | 400, 600 | Body text, buttons, labels, navigation, tables and badges |
-| `font-display` | League Spartan | 600 | `h1` to `h3` in the apps. `whose-components` sets it on `h1` to `h6`. |
-| `font-headline` | Kanit | 300, 500, 600 | The marketing hero headline (500), the `hub` sign-in panel and secondary headlines (300) |
+| `font-sans` | Schibsted Grotesk | 400 to 800 | Body text (400), buttons and labels (600) |
+| `font-display` | Schibsted Grotesk | 400 to 800 | Headings (700). `whose-components` sets it on `h1` to `h6`. |
+| `font-headline` | Schibsted Grotesk | 400 to 800 | The marketing hero headline, the `hub` sign-in panel and secondary headlines |
 
-For Kanit, `font-medium` (500) is semibold and `font-semibold` (600) is bold.
+All three use one family. `font-headline` keeps its name, so existing views work.
 
 ## What the gem holds
 
-- `app/assets/tailwind/launchd_brand/engine.css`: the 15 brand color roles, the box shadow, the body font, and the 3 Launchd colors, in light and dark mode. It also adds the Tailwind font `headline`.
+- `app/assets/tailwind/launchd_brand/engine.css`: the 15 brand color roles, the box shadow, the body and display fonts, and the 3 Launchd colors, in light and dark mode. It also adds the Tailwind font `headline`.
 - 4 SVG logos: `launchd/brand/logo-black.svg`, `launchd/brand/logo-white.svg`, `launchd/brand/icon-black.svg` and `launchd/brand/icon-white.svg`.
-- The partial `launchd/brand/fonts`: 2 preconnect links and the Google Fonts link for Kanit, League Spartan and Open Sans.
+- The partial `launchd/brand/fonts`: 2 preconnect links and the Google Fonts link for Schibsted Grotesk (400 to 800).
 - The Tailwind colors `highlight`, `on-highlight` and `lavender`, and the Tailwind font `headline`.
 
 The Ruby module is `Launchd::Brand`. The engine name is `launchd_brand`, so the Tailwind source and the built CSS file keep that name.
