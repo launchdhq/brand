@@ -7,8 +7,8 @@
 | Tailwind font | Font | Weights | Use |
 |---|---|---|---|
 | `font-sans` | Schibsted Grotesk | 400 to 800 | Body text (400), buttons and labels (600) |
-| `font-display` | Schibsted Grotesk | 400 to 800 | Headings (700). `whose-components` sets it on `h1` to `h6`. |
-| `font-headline` | Schibsted Grotesk | 400 to 800 | The marketing hero headline, the `hub` sign-in panel and secondary headlines |
+| `font-display` | Schibsted Grotesk | 400 to 800 | App headings (600). `whose-components` sets the font on `h1` to `h6`, and `font-semibold` on `h1` to `h3`. |
+| `font-headline` | Schibsted Grotesk | 400 to 800 | Marketing headlines (700, `font-bold`), the `hub` sign-in panel and secondary headlines |
 
 All three use one family. `font-headline` keeps its name, so existing views work.
 
