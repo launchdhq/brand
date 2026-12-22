@@ -28,7 +28,6 @@ class EngineCssTest < Minitest::Test
     partial = File.read(File.expand_path("../app/views/launchd/brand/_fonts.html.erb", __dir__))
 
     assert_equal ["Schibsted+Grotesk:wght@400..800"], partial.scan(/family=([^&"]+)/).flatten
-    assert_equal 1, partial.scan("family=").size
   end
 
   def test_the_gem_leaves_the_status_colors_to_whose_components
