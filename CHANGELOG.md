@@ -8,11 +8,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 ### Added
 - Add Dependabot config with grouped Bundler updates
-- `--whose-font-display`, so that `h1` to `h6` use Schibsted Grotesk.
-### Changed
-- The brand font is Schibsted Grotesk (400 to 800) in place of Kanit, League Spartan and Open Sans. `--whose-font-sans`, `--whose-font-display` and `--font-headline` all use it. The class `font-headline` keeps its name.
-- The font link loads only `Schibsted+Grotesk:wght@400..800`.
-- Kanit Light headlines (`font-light`) must become `font-normal`, because the weights start at 400.
 ### Security
 - `websocket-driver` goes from 0.8.2 to 0.9.2, and `websocket-extensions` from 0.1.5 to 0.3.0.
 - `rack` goes from 3.2.8 to 3.2.9.
