@@ -14,7 +14,7 @@ All three use one family. `font-headline` keeps its name, so existing views work
 
 ## What the gem holds
 
-- `app/assets/tailwind/launchd_brand/engine.css`: the 15 brand color roles, the box shadow, the body and display fonts, and the 3 Launchd colors, in light and dark mode. It also adds the Tailwind font `headline`.
+- `app/assets/tailwind/launchd_brand/engine.css`: the 18 brand color roles, the box shadow, the body and display fonts, and the 3 Launchd colors, in light and dark mode. It also adds the Tailwind font `headline`.
 - 4 SVG logos: `launchd/brand/logo-black.svg`, `launchd/brand/logo-white.svg`, `launchd/brand/icon-black.svg` and `launchd/brand/icon-white.svg`.
 - The partial `launchd/brand/fonts`: 2 preconnect links and the Google Fonts link for Schibsted Grotesk (400 to 800).
 - The Tailwind colors `highlight`, `on-highlight` and `lavender`, and the Tailwind font `headline`.
