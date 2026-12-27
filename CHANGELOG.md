@@ -6,8 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+
+## [0.5.0] - 2026-12-27
+### Added
+- `--whose-secondary-hover`, `--whose-secondary-hover-text` and `--whose-secondary-hover-border`. In light mode, the secondary button becomes lavender on hover. In dark mode, it gets a lavender edge.
+- A "Dark mode" section in `USAGE.md`.
 ### Changed
 - Bump minitest from 5.27.0 to 6.1.0
+- Light mode: the page is `#f5f7f6`, and the table header is `#eeeef8`.
+- Light mode: the secondary button is `#f5f5f4` with the edge `#e7e5e4`, the same look as the `whose-components` default.
+- Dark mode: the page is `#09090b`, a card is `#18181b`, and the table header is `#27272a`.
+- Dark mode: borders and field edges are `#71717a`, and muted text is `#a1a1aa`.
+- Dark mode: the skeleton is `#3f3f46`. The secondary button keeps `#332a7c`.
 
 ## [0.4.2] - 2026-12-22
 ### Added
@@ -87,7 +97,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - The Launchd brand engine: the colour tokens for whose-components, the fonts and the logo.
 
-[Unreleased]: https://github.com/launchdhq/brand/compare/v0.4.2...HEAD
+[Unreleased]: https://github.com/launchdhq/brand/compare/v0.5.0...HEAD
+[0.5.0]: https://github.com/launchdhq/brand/compare/v0.4.2...v0.5.0
 [0.4.2]: https://github.com/launchdhq/brand/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/launchdhq/brand/compare/v0.4.0...v0.4.1
 [0.4.0]: https://github.com/launchdhq/brand/compare/v0.3.0...v0.4.0
