@@ -4,7 +4,8 @@ require "test_helper"
 
 class EngineCssTest < Minitest::Test
   WHOSE_ROLES = %w[canvas surface subtle fg muted border field-border box-border box-shadow skeleton
-                   secondary secondary-border accent on-accent accent-soft accent-text].freeze
+                   secondary secondary-border secondary-hover secondary-hover-text secondary-hover-border
+                   accent on-accent accent-soft accent-text].freeze
   ROLES = WHOSE_ROLES.map { "--whose-#{it}" } + %w[--launchd-highlight --launchd-on-highlight --launchd-lavender]
   CSS = File.read(File.expand_path("../app/assets/tailwind/launchd_brand/engine.css", __dir__))
 

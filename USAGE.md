@@ -7,6 +7,11 @@ The Launchd brand has two looks.
 - **Sign-in and sign-up (`hub`):** a navy marketing panel with a headline (`font-headline`) and one yellow highlight, next to the quiet form. On a phone, the panel sits above the form. This panel is the only yellow in `hub`.
 - **Confirm email, forgot password and reset password (`hub`):** the quiet form, with the logo above the card and no panel.
 
+# Dark mode
+
+- A page, a card, a table header and a border are grey or almost black, with no color tint. Navy bands and the sign-in panel are also grey in dark mode.
+- Small parts keep a brand color: the main and secondary buttons, links, focus outlines, accent badges and the yellow highlight.
+
 # Fonts
 
 - Schibsted Grotesk is the only font. It loads in the weights 400 to 800.
