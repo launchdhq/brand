@@ -6,7 +6,7 @@
   --whose-muted: #5b5680;
   --whose-border: #cfd6d2;
   --whose-field-border: #7e8983;
-  --whose-box-border: transparent;
+  --whose-box-border: var(--whose-border);
   --whose-box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
   --whose-skeleton: #c8d0cc;
   --whose-secondary: #f5f5f4;
