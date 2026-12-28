@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.1] - 2026-12-28
+### Changed
+- In light mode, a table, a card, a list, a modal and a card skeleton have a grey border (`#cfd6d2`). Before, the border was transparent, and the white background showed as a white line around the table header.
+
 ## [0.5.0] - 2026-12-27
 ### Added
 - `--whose-secondary-hover`, `--whose-secondary-hover-text` and `--whose-secondary-hover-border`. In light mode, the secondary button becomes lavender on hover. In dark mode, it gets a lavender edge.
@@ -97,7 +101,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - The Launchd brand engine: the colour tokens for whose-components, the fonts and the logo.
 
-[Unreleased]: https://github.com/launchdhq/brand/compare/v0.5.0...HEAD
+[Unreleased]: https://github.com/launchdhq/brand/compare/v0.5.1...HEAD
+[0.5.1]: https://github.com/launchdhq/brand/compare/v0.5.0...v0.5.1
 [0.5.0]: https://github.com/launchdhq/brand/compare/v0.4.2...v0.5.0
 [0.4.2]: https://github.com/launchdhq/brand/compare/v0.4.1...v0.4.2
 [0.4.1]: https://github.com/launchdhq/brand/compare/v0.4.0...v0.4.1
